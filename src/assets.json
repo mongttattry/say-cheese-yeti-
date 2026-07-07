@@ -1,0 +1,1183 @@
+{
+  "sprites": {
+    "2dbasic": {
+      "url": "https://agent8-games.verse8.io/assets/2d/sprite_characters/2dbasic.png",
+      "description": "2dbasic",
+      "metadata": {
+        "frameWidth": 111,
+        "frameHeight": 83
+      }
+    },
+    "player_yeti_stand": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ae807152-c866-40.png",
+      "description": "Yeti idle/stand sprite sheet, 2x3 grid, 6 frames",
+      "metadata": {
+        "frameWidth": 88,
+        "frameHeight": 122,
+        "columns": 3,
+        "rows": 2
+      }
+    },
+    "player_yeti_move": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/7fcd7d41-b1fb-44.png",
+      "description": "Yeti walking animation sprite sheet, 2x3 grid, 6 frames",
+      "metadata": {
+        "frameWidth": 100,
+        "frameHeight": 118,
+        "columns": 3,
+        "rows": 2
+      }
+    },
+    "player_yeti_jump": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/d744dedd-5414-4a.png",
+      "description": "Yeti jump animation sprite sheet, 1x2 grid, 2 frames",
+      "metadata": {
+        "frameWidth": 135,
+        "frameHeight": 123,
+        "columns": 2,
+        "rows": 1
+      }
+    },
+    "player_yeti_attack": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/974919aa-f7df-41.png",
+      "description": "Yeti melee attack animation, 1x2 grid, 2 frames",
+      "metadata": {
+        "frameWidth": 140,
+        "frameHeight": 123,
+        "columns": 2,
+        "rows": 1
+      }
+    },
+    "player_yeti_stun": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/01315902-0337-41.png",
+      "description": "Yeti stun animation, 3x3 grid, 8 frames",
+      "metadata": {
+        "frameWidth": 150,
+        "frameHeight": 85,
+        "columns": 3,
+        "rows": 3
+      }
+    }
+  },
+  "backgrounds": {
+    "bg_main": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/bb83cb86-5c69-47.png",
+      "description": "Main game background (map1 - winter wonderland)",
+      "metadata": { "width": 3500, "height": 1600 }
+    },
+    "bg_main2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/d2f0b5d9-fd30-49.png",
+      "description": "Map2 game background (whimsical alien planet)",
+      "metadata": { "width": 3500, "height": 1600 }
+    },
+    "bg_main3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6c45fef9-8ec2-41.png",
+      "description": "Map3 game background (snowy mountain and forest 3500x1600)",
+      "metadata": { "width": 3500, "height": 1600 }
+    },
+    "bg_floor": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/9e6b8559-6997-47.png",
+      "description": "Ground floor tile, seamless",
+      "metadata": { "width": 1920, "height": 180 }
+    },
+    "bg_lobby": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f7427626-db17-40.png",
+      "description": "Lobby background (Korean)",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "bg_lobby_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b55c4260-892e-46.png",
+      "description": "Lobby background (English)",
+      "metadata": { "width": 1672, "height": 941 }
+    }
+  },
+  "tiles": {
+    "btn_closet": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2736aad5-0e2e-48.png",
+      "description": "Closet button (Korean)",
+      "metadata": { "width": 190, "height": 232 }
+    },
+    "btn_closet_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/d847f066-3387-42.png",
+      "description": "Closet button (English)",
+      "metadata": { "width": 190, "height": 232 }
+    },
+    "btn_album": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/96b06c1a-2734-48.png",
+      "description": "Photo album button (Korean)",
+      "metadata": { "width": 190, "height": 232 }
+    },
+    "btn_album_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/5af2655f-b4df-4f.png",
+      "description": "Photo album button (English)",
+      "metadata": { "width": 191, "height": 230 }
+    },
+    "btn_play": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/7740c288-926a-43.png",
+      "description": "PLAY button",
+      "metadata": { "width": 495, "height": 211 }
+    },
+    "btn_tutorial": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b69af368-a168-4b.png",
+      "description": "Tutorial button v2",
+      "metadata": { "width": 104, "height": 80 }
+    },
+    "btn_tutorial_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b69af368-a168-4b.png",
+      "description": "Tutorial button v2 (English)",
+      "metadata": { "width": 104, "height": 80 }
+    },
+    "bg_matching": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e79301d6-d595-4f.png",
+      "description": "Matching screen background",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "profile_you": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/08151099-7a1a-4a.png",
+      "description": "Player profile card - YOU",
+      "metadata": { "width": 310, "height": 462 }
+    },
+    "profile_matched": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/84f498df-3e14-49.png",
+      "description": "Opponent profile card - matched",
+      "metadata": { "width": 272, "height": 441 }
+    },
+    "profile_waiting": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/5f8ee39b-a3b7-48.png",
+      "description": "Opponent profile card - waiting",
+      "metadata": { "width": 272, "height": 441 }
+    },
+    "icon_camera": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/3f1b21c4-5a5e-45.png",
+      "description": "Camera icon for matching screen",
+      "metadata": { "width": 184, "height": 151 }
+    },
+    "txt_matching": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ad9e0fea-5524-4b.png",
+      "description": "Matching text image (Korean)",
+      "metadata": { "width": 602, "height": 190 }
+    },
+    "txt_matching_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/1064ebcc-071c-4f.png",
+      "description": "Matching text image (English)",
+      "metadata": { "width": 672, "height": 149 }
+    },
+    "txt_matched": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/30408ad5-6ad5-4f.png",
+      "description": "Match complete text image (Korean)",
+      "metadata": { "width": 602, "height": 190 }
+    },
+    "txt_matched_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/71630210-73c9-42.png",
+      "description": "Match complete text image (English)",
+      "metadata": { "width": 968, "height": 174 }
+    },
+    "bg_nickname": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f1853ac5-b620-44.png",
+      "description": "Nickname screen background",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "btn_confirm": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/15a11470-f731-4e.png",
+      "description": "Confirm button",
+      "metadata": { "width": 328, "height": 101 }
+    },
+    "bg_tutorial": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/63a42541-de7e-47.png",
+      "description": "Tutorial screen background",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "txt_tutorial": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/5e4c6952-5888-4f.png",
+      "description": "Tutorial title text (Korean)",
+      "metadata": { "width": 237, "height": 79 }
+    },
+    "txt_tutorial_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/563ae83c-911a-46.png",
+      "description": "Tutorial title text (English)",
+      "metadata": { "width": 277, "height": 72 }
+    },
+    "bg_closet": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/c357ac96-858b-47.png",
+      "description": "Closet screen background (Korean)",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "bg_closet_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0aecb16f-0275-45.png",
+      "description": "Closet screen background (English)",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "btn_arrow_blue": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/d6b1cf36-6f27-45.png",
+      "description": "Navigation arrow button for tutorial",
+      "metadata": { "width": 123, "height": 113 }
+    },
+    "btn_close": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e97c07a5-ebee-40.png",
+      "description": "Close/X button",
+      "metadata": { "width": 77, "height": 77 }
+    },
+    "btn_equip_crown_active": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e6218bfe-c5be-49.png",
+      "description": "Equip button - crown currency active",
+      "metadata": { "width": 172, "height": 78 }
+    },
+    "btn_equip_crown_inactive": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cd7c3498-8e1e-4a.png",
+      "description": "Equip button - crown currency inactive",
+      "metadata": { "width": 172, "height": 78 }
+    },
+    "btn_equip_photo_active": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0abd5d7b-5f27-4b.png",
+      "description": "Equip button - photo currency active",
+      "metadata": { "width": 172, "height": 78 }
+    },
+    "btn_equip_photo_inactive": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0e69fa7a-da04-4e.png",
+      "description": "Equip button - photo currency inactive",
+      "metadata": { "width": 172, "height": 78 }
+    },
+    "btn_undo": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0dcacd61-9e2a-46.png",
+      "description": "Undo/reset button (Korean)",
+      "metadata": { "width": 339, "height": 106 }
+    },
+    "btn_undo_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/02ba51e9-6848-49.png",
+      "description": "Undo/reset button (English)",
+      "metadata": { "width": 339, "height": 106 }
+    },
+    "btn_equip_crown_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/932c4b4e-ecd2-4e.png",
+      "description": "Equip button - crown currency (English)",
+      "metadata": { "width": 172, "height": 78 }
+    },
+    "btn_equip_photo_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cb599982-58b2-41.png",
+      "description": "Equip button - photo currency (English)",
+      "metadata": { "width": 172, "height": 78 }
+    },
+    "bg_title": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/4b03684e-7043-49.png",
+      "description": "Title/loading screen background",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "countdown_3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f74883a5-627b-45.png",
+      "description": "Countdown number 3",
+      "metadata": { "width": 278, "height": 223 }
+    },
+    "countdown_2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2aaf07a8-ba2b-43.png",
+      "description": "Countdown number 2",
+      "metadata": { "width": 278, "height": 223 }
+    },
+    "countdown_1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/11f07de9-1208-45.png",
+      "description": "Countdown number 1",
+      "metadata": { "width": 278, "height": 223 }
+    },
+    "ui_look_here": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2f940930-8172-4a.png",
+      "description": "Look here banner (Korean)",
+      "metadata": { "width": 489, "height": 194 }
+    },
+    "ui_look_here_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/db844112-1549-45.png",
+      "description": "Look here banner (English)",
+      "metadata": { "width": 489, "height": 194 }
+    },
+    "ui_last_shot": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2d6b1f41-ce49-48.png",
+      "description": "Last shot banner (Korean)"
+    },
+    "ui_last_shot_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/21eba38c-d875-49.png",
+      "description": "Last shot banner (English)",
+      "metadata": { "width": 489, "height": 194 }
+    },
+    "frame_normal": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/25fc6385-31a6-48.png",
+      "description": "Camera viewfinder frame - normal (green)",
+      "metadata": { "width": 446, "height": 253 }
+    },
+    "frame_lastshot": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8d21824e-0910-40.png",
+      "description": "Camera viewfinder frame - last shot (red)",
+      "metadata": { "width": 447, "height": 299 }
+    },
+    "ui_cameraman": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/00e7fab9-e747-4f.png",
+      "description": "Cameraman appears banner (Korean)"
+    },
+    "ui_cameraman_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2df06d4f-423c-43.png",
+      "description": "Cameraman appears banner (English)",
+      "metadata": { "width": 489, "height": 194 }
+    },
+    "album_bg": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/770528cd-9f35-4a.png",
+      "description": "Photo album background (Korean)",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "album_bg_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/7fbfdf09-b390-4a.png",
+      "description": "Photo album background (English)",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "btn_exit": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/39b9496a-3770-4a.png",
+      "description": "Exit button (Korean)",
+      "metadata": { "width": 250, "height": 131 }
+    },
+    "btn_exit_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/767f7c4b-53ea-4e.png",
+      "description": "Exit button (English)",
+      "metadata": { "width": 250, "height": 131 }
+    },
+    "btn_arrow": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/05578820-4f1d-47.png",
+      "description": "Navigation arrow button",
+      "metadata": { "width": 123, "height": 113 }
+    },
+    "info_page": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/94689050-6495-42.png",
+      "description": "Page indicator",
+      "metadata": { "width": 266, "height": 100 }
+    },
+    "info_count": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/9b7ab005-261f-42.png",
+      "description": "Photo count display",
+      "metadata": { "width": 387, "height": 144 }
+    },
+    "panel_stats": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e380ecd0-6924-48.png",
+      "description": "My Records panel (Korean)",
+      "metadata": { "width": 350, "height": 304 }
+    },
+    "panel_stats_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e615f672-590a-4b.png",
+      "description": "My Records panel (English)",
+      "metadata": { "width": 350, "height": 304 }
+    },
+    "platforms_all": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/93ec46bc-0ca3-4d.png",
+      "description": "Platform A tile, 298x67",
+      "metadata": { "width": 298, "height": 67 }
+    },
+    "platform1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8822a74f-2e88-4a.png",
+      "description": "Small floating ice platform A",
+      "metadata": { "width": 100, "height": 56 }
+    },
+    "platform2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/01eeb622-a6c6-4b.png",
+      "description": "Platform B, 298x67",
+      "metadata": { "width": 298, "height": 67 }
+    },
+    "platform3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a26e4cd8-9ef1-45.png",
+      "description": "Platform D, 200x67",
+      "metadata": { "width": 200, "height": 67 }
+    },
+    "platform5": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6e1bc3c8-14fa-40.png",
+      "description": "Platform E, 886x67",
+      "metadata": { "width": 886, "height": 67 }
+    },
+    "platform_map2_1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/c2c96478-0b2f-41.png",
+      "description": "Map2 platform 1, 64x45",
+      "metadata": { "width": 64, "height": 45 }
+    },
+    "platform_map2_2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f3418ffb-b57a-42.png",
+      "description": "Map2 platform 2, 164x55",
+      "metadata": { "width": 164, "height": 55 }
+    },
+    "platform_map2_3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/1988462a-b9c5-4e.png",
+      "description": "Map2 platform 3, 264x55",
+      "metadata": { "width": 264, "height": 55 }
+    },
+    "platform_map2_4": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ce7b3775-d473-48.png",
+      "description": "Map2 platform 4, 463x55",
+      "metadata": { "width": 463, "height": 55 }
+    },
+    "deco_statue": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/64f6b6b7-0572-48.png",
+      "description": "Stone statue decoration",
+      "metadata": { "width": 108, "height": 68 }
+    },
+    "deco_snowman1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/9c79245f-3ceb-4a.png",
+      "description": "Snowman with bow tie",
+      "metadata": { "width": 60, "height": 68 }
+    },
+    "deco_snowman2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/46d14e7d-010e-40.png",
+      "description": "Snowman with scarf",
+      "metadata": { "width": 52, "height": 68 }
+    },
+    "deco_monk": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/c1748253-a458-4c.png",
+      "description": "Monk statue with red scarf, snowy arch",
+      "metadata": { "width": 84, "height": 96 }
+    },
+    "deco_igloo": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8ff09048-72a7-42.png",
+      "description": "Igloo decoration",
+      "metadata": { "width": 432, "height": 140 }
+    },
+    "deco_ice_crystal": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/81a9b394-685a-4a.png",
+      "description": "Ice crystal monolith decoration",
+      "metadata": { "width": 156, "height": 200 }
+    },
+    "deco_stone_ruin": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/7e52fc50-9044-4c.png",
+      "description": "Stone ruin monument decoration",
+      "metadata": { "width": 80, "height": 140 }
+    },
+    "bg_result": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e77edf33-21dd-45.png",
+      "description": "Game result screen background",
+      "metadata": { "width": 1920, "height": 1080 }
+    },
+    "btn_result_exit": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6c6d58f8-dbcf-4f.png",
+      "description": "Result screen exit button (Korean)"
+    },
+    "btn_result_exit_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b2382d25-7d78-4e.png",
+      "description": "Result screen exit button (English)",
+      "metadata": { "width": 250, "height": 131 }
+    },
+    "btn_save": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/d62b5915-23d0-45.png",
+      "description": "Save photo button (Korean)"
+    },
+    "btn_save_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8b58eea0-d304-48.png",
+      "description": "Save photo button (English)",
+      "metadata": { "width": 244, "height": 56 }
+    },
+    "btn_saved": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6f79ffed-02a3-4b.png",
+      "description": "Already saved photo button (Korean)"
+    },
+    "btn_saved_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0b0f31e1-0383-4b.png",
+      "description": "Already saved photo button (English)",
+      "metadata": { "width": 244, "height": 56 }
+    },
+    "btn_delete_photo": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/386451cd-79db-49.png",
+      "description": "Delete photo button (Korean)",
+      "metadata": { "width": 266, "height": 100 }
+    },
+    "btn_delete_photo_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/193cc853-4a4e-4a.png",
+      "description": "Delete photo button (English)",
+      "metadata": { "width": 266, "height": 97 }
+    },
+    "scoreboard": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/17ddc884-5482-4d.png",
+      "description": "Scoreboard panel (Korean)",
+      "metadata": { "width": 287, "height": 237 }
+    },
+    "scoreboard_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/eb275388-1015-4b.png",
+      "description": "Scoreboard panel (English)",
+      "metadata": { "width": 287, "height": 237 }
+    },
+    "txt_results": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/68a4a450-fc2e-4d.png",
+      "description": "Results title (Korean)",
+      "metadata": { "width": 333, "height": 105 }
+    },
+    "txt_results_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6a72a006-7609-47.png",
+      "description": "Results title (English)",
+      "metadata": { "width": 325, "height": 89 }
+    },
+    "txt_best_shot": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ab0ee839-87d3-40.png",
+      "description": "Best shot guide text (Korean)",
+      "metadata": { "width": 234, "height": 20 }
+    },
+    "txt_best_shot_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/5f7297d3-836c-44.png",
+      "description": "Best shot guide text (English)",
+      "metadata": { "width": 302, "height": 22 }
+    },
+    "skill_q_active": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0cd73e78-d81b-47.png",
+      "description": "Skill Q dash button active",
+      "metadata": { "width": 40, "height": 54 }
+    },
+    "skill_q_inactive": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ea1202c5-91e5-4a.png",
+      "description": "Skill Q dash button inactive",
+      "metadata": { "width": 40, "height": 54 }
+    },
+    "skill_e_active": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/51ca3798-3654-46.png",
+      "description": "Skill E pepe button active",
+      "metadata": { "width": 40, "height": 54 }
+    },
+    "skill_e_inactive": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/07b532b5-2cc3-4d.png",
+      "description": "Skill E pepe button inactive",
+      "metadata": { "width": 40, "height": 54 }
+    },
+    "skill_w_active": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cd974fb6-7a3a-47.png",
+      "description": "Skill W smash button active",
+      "metadata": { "width": 40, "height": 54 }
+    },
+    "skill_w_inactive": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b3dfc1f5-c197-41.png",
+      "description": "Skill W smash button inactive",
+      "metadata": { "width": 40, "height": 54 }
+    },
+    "tutorial_1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/874030e7-3b02-43.png",
+      "description": "Tutorial image 1",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "tutorial_2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/bc3a1cc1-4f5f-4a.png",
+      "description": "Tutorial image 2",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "tutorial_3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ff4276e3-232c-4f.png",
+      "description": "Tutorial image 3",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "tutorial_3_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/916def7e-128c-4c.png",
+      "description": "Tutorial image 3 (English)",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "tutorial_4": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a1d7ceec-86cf-4c.png",
+      "description": "Tutorial image 4",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "tutorial_4_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/4e2c5ab8-3508-47.png",
+      "description": "Tutorial image 4 (English)",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "tutorial_5": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/1e301f27-5ba5-45.png",
+      "description": "Tutorial image 5",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "hud_timer": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/522b78de-ec48-48.png",
+      "description": "Timer HUD background (Korean)",
+      "metadata": { "width": 272, "height": 100 }
+    },
+    "hud_timer_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/265e2cdf-45a1-41.png",
+      "description": "Timer HUD background (English)",
+      "metadata": { "width": 272, "height": 100 }
+    },
+    "hud_shots": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b0296b53-bb25-4c.png",
+      "description": "Remaining shots HUD background (Korean)",
+      "metadata": { "width": 272, "height": 100 }
+    },
+    "hud_shots_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/eabc3864-f09d-41.png",
+      "description": "Remaining shots HUD background (English)",
+      "metadata": { "width": 272, "height": 100 }
+    },
+    "icon_sprout": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a8946bcd-543f-49.png",
+      "description": "Sprout item icon",
+      "metadata": { "width": 78, "height": 65 }
+    },
+    "icon_sunglasses": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f797fe27-053a-47.png",
+      "description": "Sunglasses item icon",
+      "metadata": { "width": 78, "height": 65 }
+    },
+    "bgm_gameplay": {
+      "url": "https://resource-static.msu.io/data/Sound/BgmEvent/wichTower.mp3",
+      "description": "Gameplay BGM - wichTower",
+      "metadata": { "duration_ms": 160052 }
+    },
+    "sfx_camera": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8c7612ce-ff56-4c.mp3",
+      "description": "Camera shutter SFX"
+    },
+    "sfx_equip": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/3e939e77-3a10-47.mp3",
+      "description": "Equip button SFX"
+    },
+    "sfx_enter": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/915f4f22-9e58-49.mp3",
+      "description": "Screen enter SFX (tutorial/gallery/settings)"
+    },
+    "sfx_dash": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/03299540-f128-4c.mp3",
+      "description": "Dash skill SFX"
+    },
+    "sfx_smash": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/c39242fb-921a-40.mp3",
+      "description": "Smash skill SFX"
+    },
+    "sfx_stun": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e7f9d012-24fc-4a.mp3",
+      "description": "Yeti stun/fall SFX"
+    },
+    "sfx_lastshot": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/08013361-e72d-41.mp3",
+      "description": "Last shot UI SFX"
+    },
+    "sfx_cameraman": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/60b6b083-87b8-4c.mp3",
+      "description": "Cameraman appearance SFX"
+    },
+    "sfx_lookhere": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2dd93ce5-6dcd-46.mp3",
+      "description": "Look here UI SFX"
+    },
+    "sfx_click": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/35ae7d0b-ac4a-42.mp3",
+      "description": "Generic button click SFX"
+    },
+    "sfx_skillsfx": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6c628389-67cb-4f.mp3",
+      "description": "Pepe skill SFX"
+    },
+    "sfx_matching": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6ee649b9-bf2d-42.mp3",
+      "description": "Matching screen BGM"
+    },
+    "bg_rotate": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/25300ea3-83fd-45.png",
+      "description": "Rotate device guide background",
+      "metadata": { "width": 1080, "height": 1920 }
+    },
+    "icon_rotate": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/11cf338b-12d7-47.png",
+      "description": "Rotate device icon",
+      "metadata": { "width": 28, "height": 40 }
+    },
+    "deco_guide_arrow": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0f80c97c-6732-4b.png",
+      "description": "Off-screen photo zone guide arrow, 2x3 spritesheet, 6 frames",
+      "metadata": { "width": 360, "height": 680, "frameWidth": 120, "frameHeight": 340, "frames": 6 }
+    },
+    "sfx_jumpsfx": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/90f6b210-eb2a-41.mp3",
+      "description": "Jump SFX"
+    },
+    "effect_pepe": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/1c621cea-b00b-45.png",
+      "description": "Pepe skill effect spritesheet",
+      "metadata": { "width": 616, "height": 522, "frameWidth": 154, "frameHeight": 174, "frames": 12 }
+    },
+    "sfx_jump": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-2c6ef167-a124-4f18-86a5-184fa61039fe.ogg",
+      "description": "Jump SFX"
+    },
+    "sfx_dash": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-c35a0ef8-58bc-42da-9c07-ea6da42aaca7.ogg",
+      "description": "Dash SFX"
+    },
+    "sfx_pepe": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-4eef1fec-4622-4938-b80b-5ed3f761f5f9.ogg",
+      "description": "Pepe summon SFX"
+    },
+    "sfx_smash": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-09c05c1c-60c9-46b9-a248-2f247b293284.ogg",
+      "description": "Smash SFX"
+    },
+    "effect_dash": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/97c52bee-e0f8-47.png",
+      "description": "Dash ice effect spritesheet",
+      "metadata": { "width": 252, "height": 420, "frameWidth": 84, "frameHeight": 140, "frames": 9 }
+    },
+    "effect_snow": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2ad5a514-522e-44.png",
+      "description": "Snow storm effect spritesheet (PC)",
+      "metadata": { "width": 3200, "height": 1800, "frameWidth": 800, "frameHeight": 600, "frames": 10 }
+    },
+    "effect_snow_mobile": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/1a660799-e25a-45.png",
+      "description": "Snow storm effect (mobile)",
+      "metadata": { "width": 800, "height": 450 }
+    },
+    "sfx_impact": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-30e08d3d-a136-490c-8af6-7e60ddfb3725.ogg",
+      "description": "Impact boom SFX"
+    },
+    "bgm_lobby": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-f85fadcf-8bb3-4e90-acf2-78fab72e3951.ogg",
+      "description": "Lobby BGM - cheerful forest friends"
+    },
+    "bgm_gameplay": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-946eae64-bf30-430c-8458-adb9f00be6e3.ogg",
+      "description": "Gameplay BGM - upbeat racing"
+    },
+    "sfx_click": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-b978ef8e-3813-406b-9e61-5d972cc47cba.ogg",
+      "description": "Button click SFX"
+    },
+    "sfx_page": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-ad22e418-6a10-44dd-aaf1-85662e0a457b.ogg",
+      "description": "Page flip SFX"
+    },
+    "sfx_complete": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-a15713d9-8ed9-4f34-b528-d53cb7e80f3c.ogg",
+      "description": "Mission complete SFX"
+    },
+    "sfx_tap": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-b84cb640-1259-4448-a995-903429e837d2.ogg",
+      "description": "Keyboard tap SFX"
+    },
+    "sfx_ding": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-c70c9113-4da4-417c-b1e8-85c9752293a2.ogg",
+      "description": "Notification ding SFX"
+    },
+    "sfx_fanfare": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-6313b39f-1b41-4833-9bc6-191d59142930.ogg",
+      "description": "Victory fanfare SFX"
+    },
+    "sfx_alarm": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-9b281a63-2b2c-4a0a-abc2-99934dc94007.ogg",
+      "description": "Warning alarm SFX"
+    },
+    "sfx_play": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3-1782397156315/static-assets/audio-573870d5-4ae0-4437-8521-cbc9d3c16dd0.ogg",
+      "description": "Play button SFX"
+    },
+    "sfx_race_count": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/93f104b9-e1bf-4b.mp3",
+      "description": "Racing countdown/SFX"
+    },
+    "effect_smash": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a40a4e1a-6a12-46.png",
+      "description": "Smash impact effect spritesheet",
+      "metadata": { "width": 972, "height": 768, "frameWidth": 324, "frameHeight": 256, "frames": 9 }
+    },
+    "ranking_board": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/274ed66d-b74e-43.png",
+      "description": "Ranking board header UI (Korean)"
+    },
+    "ranking_board_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/ae20b387-b808-45.png",
+      "description": "Ranking board header UI (English)",
+      "metadata": { "width": 287, "height": 237 }
+    },
+    "btn_settings": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2f4eb8b3-448b-45.png",
+      "description": "Settings button (Korean)"
+    },
+    "btn_settings_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/09bb1557-f3ac-41.png",
+      "description": "Settings button (English)",
+      "metadata": { "width": 191, "height": 230 }
+    },
+    "dialog_settings": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b40754f3-23a0-45.png",
+      "description": "Settings dialog panel (Korean)",
+      "metadata": { "width": 1080, "height": 805 }
+    },
+    "dialog_settings_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/07e675f1-ac6e-4c.png",
+      "description": "Settings dialog panel (English)",
+      "metadata": { "width": 1080, "height": 805 }
+    },
+    "btn_lang_kr": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/39b94eec-7dfb-41.png",
+      "description": "Language toggle button - Korean active",
+      "metadata": { "width": 349, "height": 121 }
+    },
+    "btn_lang_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f35cbb6f-0212-47.png",
+      "description": "Language toggle button - English active",
+      "metadata": { "width": 349, "height": 121 }
+    },
+    "txt_max_chars": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/1649eebf-023c-4b.png",
+      "description": "Max 6 chars label"
+    },
+    "txt_enter_nickname": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/87c4456b-c99e-44.png",
+      "description": "Please enter a nickname title (Korean)",
+      "metadata": { "width": 289, "height": 47 }
+    },
+    "txt_enter_nickname_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cc5d4591-5228-47.png",
+      "description": "Please enter a nickname title (English)",
+      "metadata": { "width": 420, "height": 41 }
+    },
+    "bg_title_en": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/10240749-fc64-46.png",
+      "description": "Title screen English version",
+      "metadata": { "width": 1672, "height": 941 }
+    },
+    "btn_ok": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a7628eea-c73d-47.png",
+      "description": "OK button English version"
+    },
+    "deco_penguin": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b99c70f0-6820-4c.png",
+      "description": "Animated penguin emerging/submerging in snow, 4x5 spritesheet, 19 frames",
+      "metadata": { "width": 460, "height": 288, "frameWidth": 92, "frameHeight": 72, "frames": 19 }
+    },
+    "deco_cloud_eyes": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/148a7bc8-e893-4f.png",
+      "description": "Animated cloud character with blinking eyes, 5x5 spritesheet, 24 frames",
+      "metadata": { "width": 800, "height": 160, "frameWidth": 160, "frameHeight": 32, "frames": 24 }
+    },
+    "deco_glasses_penguin": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2eff884f-2ea1-40.png",
+      "description": "Animated penguin with glasses wiggling, 2x2 spritesheet, 4 frames",
+      "metadata": { "width": 168, "height": 96, "frameWidth": 84, "frameHeight": 48, "frames": 4 }
+    },
+    "deco_cameraman1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/31002fc1-fcfd-44.png",
+      "description": "Animated cameraman taking photo, 2x3 spritesheet, 5 frames",
+      "metadata": { "width": 156, "height": 144, "frameWidth": 52, "frameHeight": 72, "frames": 5 }
+    },
+    "deco_gorilla": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0d6da601-166f-4f.png",
+      "description": "Map2: Animated gorilla smoking, 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 564, "height": 528, "frameWidth": 188, "frameHeight": 176, "frames": 8 }
+    },
+    "deco_green_octopus": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/80842d9e-83a2-4c.png",
+      "description": "Map2: Animated green octopus with musical notes, 2x2 spritesheet, 4 frames",
+      "metadata": { "width": 248, "height": 232, "frameWidth": 124, "frameHeight": 116, "frames": 4 }
+    },
+    "deco_taurus": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/85cb54fd-c2e9-43.png",
+      "description": "Map2: Animated constellation taurus, 3x3 spritesheet, 7 frames",
+      "metadata": { "width": 444, "height": 492, "frameWidth": 148, "frameHeight": 164, "frames": 7 }
+    },
+    "deco_dance1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/82b12731-d62a-47.png",
+      "description": "Map2: Animated dancing ghost 1, 4x3 spritesheet, 10 frames",
+      "metadata": { "width": 640, "height": 468, "frameWidth": 160, "frameHeight": 156, "frames": 10 }
+    },
+    "deco_dance2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/9676d554-5e22-40.png",
+      "description": "Map2: Animated dancing ghost 2, 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 640, "height": 468, "frameWidth": 160, "frameHeight": 156, "frames": 12 }
+    },
+    "tile_map3_1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e10015af-bb34-43.png",
+      "description": "Map3 platform 1 - left rock wall with icicles",
+      "metadata": { "width": 436, "height": 260 }
+    },
+    "tile_map3_2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f2449751-9b29-40.png",
+      "description": "Map3 platform 2 - flat snow-covered rock",
+      "metadata": { "width": 164, "height": 112 }
+    },
+    "tile_map3_3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/31ea411f-e382-47.png",
+      "description": "Map3 platform 3 - small irregular snow platform",
+      "metadata": { "width": 152, "height": 100 }
+    },
+    "tile_map3_4": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e83a898f-ce8d-47.png",
+      "description": "Map3 platform 4 - floating snow island with tree stump",
+      "metadata": { "width": 184, "height": 76 }
+    },
+    "tile_map3_5": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/20a6fe6b-6a91-48.png",
+      "description": "Map3 platform 5 - right rock wall with icicles",
+      "metadata": { "width": 280, "height": 348 }
+    },
+    "tile_map3_6": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/2afa507d-fb81-4e.png",
+      "description": "Map3 platform 6 - floating ice platform with ledges",
+      "metadata": { "width": 434, "height": 258 }
+    },
+    "deco_yeti_ghost": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0c6d1154-44b7-4d.png",
+      "description": "Map3: Animated yeti ghost, 4x4 spritesheet, 16 frames",
+      "metadata": { "width": 544, "height": 544, "frameWidth": 136, "frameHeight": 136, "frames": 16 }
+    },
+    "deco_white_jr_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/af6393ea-539a-47.png",
+      "description": "Map3: Animated white junior yeti, 3x4 spritesheet, 11 frames",
+      "metadata": { "width": 288, "height": 192, "frameWidth": 72, "frameHeight": 64, "frames": 11 }
+    },
+    "deco_female_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/11c3707c-dd32-43.png",
+      "description": "Map3: Animated female yeti with pink bow, 2x2 spritesheet, 4 frames",
+      "metadata": { "width": 96, "height": 96, "frameWidth": 48, "frameHeight": 48, "frames": 4 }
+    },
+    "deco_dark_jr_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e1a9a181-7667-44.png",
+      "description": "Map3: Animated dark junior yeti (brown), 2x2 spritesheet, 3 frames",
+      "metadata": { "width": 96, "height": 88, "frameWidth": 48, "frameHeight": 44, "frames": 3 }
+    },
+    "deco_paparazzi": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/4d44d68c-0061-43.png",
+      "description": "Map3: Animated paparazzi rabbit with camera, 3x4 spritesheet, 12 frames",
+      "metadata": { "width": 480, "height": 336, "frameWidth": 120, "frameHeight": 112, "frames": 12 }
+    },
+    "deco_white_mini_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b6a44e47-ab0f-42.png",
+      "description": "Map3: Animated white mini yeti idle, 3x4 spritesheet, 10 frames",
+      "metadata": { "width": 416, "height": 324, "frameWidth": 104, "frameHeight": 108, "frames": 10 }
+    },
+    "deco_scratch_party_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/acd120d0-bf50-42.png",
+      "description": "Map3: Animated party yeti scratching attack, 3x4 spritesheet, 11 frames",
+      "metadata": { "width": 288, "height": 192, "frameWidth": 72, "frameHeight": 64, "frames": 11 }
+    },
+    "deco_snow_floor": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/b35b5626-f28a-49.png",
+      "description": "Map1: Animated snow floor effect, 4x4 spritesheet, 16 frames",
+      "metadata": { "width": 1280, "height": 768, "frameWidth": 320, "frameHeight": 192, "frames": 16 }
+    },
+    "deco_pinkbean_snow_party": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e30fbb24-cea6-49.png",
+      "description": "Map1: Animated Pink Bean snow party, 3x4 spritesheet, 12 frames",
+      "metadata": { "width": 976, "height": 336, "frameWidth": 244, "frameHeight": 112, "frames": 12 }
+    },
+    "deco_rolling_mini_snow": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/42b81f22-e989-49.png",
+      "description": "Map1: Animated Rolling Mini Snow (굴러꼬마눈), 4x5 spritesheet, 19 frames",
+      "metadata": { "width": 740, "height": 528, "frameWidth": 148, "frameHeight": 132, "frames": 19 }
+    },
+    "deco_couple_snowman": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/d913e96a-0529-47.png",
+      "description": "Map1: Animated Couple Snowman (커플눈사람), 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 612, "height": 480, "frameWidth": 204, "frameHeight": 160, "frames": 8 }
+    },
+    "deco_blue_bg": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/629f534c-efb7-42.png",
+      "description": "Map1: Animated blue winter background (파란배경), 3x4 spritesheet, 12 frames",
+      "metadata": { "width": 568, "height": 240, "frameWidth": 142, "frameHeight": 80, "frames": 12 }
+    },
+    "deco_snow_explosion": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f3d1be0b-3201-41.png",
+      "description": "Map1: Animated snow explosion effect (눈효과폭발), 4x5 spritesheet, 20 frames",
+      "metadata": { "width": 4360, "height": 1440, "frameWidth": 872, "frameHeight": 360, "frames": 20 }
+    },
+    "deco_sparkle1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/883eea21-f5d6-4b.png",
+      "description": "Map1: Animated sparkle effect (반짝이1), 4x3 spritesheet, 10 frames",
+      "metadata": { "width": 336, "height": 408, "frameWidth": 84, "frameHeight": 136, "frames": 10 }
+    },
+    "deco_big_snow_pepe": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/94fd5aec-fdf7-44.png",
+      "description": "Map1: Animated big snow Pepe with penguin (거대눈사페페), 4x4 spritesheet, 15 frames",
+      "metadata": { "width": 752, "height": 528, "frameWidth": 188, "frameHeight": 132, "frames": 15 }
+    },
+    "deco_big_snowman": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8055a3f6-dd4d-47.png",
+      "description": "Map1: Animated big snowman (거대눈사람), 3x2 spritesheet, 5 frames",
+      "metadata": { "width": 792, "height": 704, "frameWidth": 264, "frameHeight": 352, "frames": 5 }
+    },
+    "deco_mon_paribre": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/54770bab-9d49-43.png",
+      "description": "Map2: Animated Mon Paribre (몬파리버), 3x2 spritesheet, 6 frames",
+      "metadata": { "width": 300, "height": 192, "frameWidth": 100, "frameHeight": 96, "frames": 6 }
+    },
+    "deco_chuchu_chair": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/83f448a2-65e4-47.png",
+      "description": "Map2: Animated Chuchu Chair (츄츄의자), 3x3 spritesheet, 7 frames",
+      "metadata": { "width": 522, "height": 429, "frameWidth": 174, "frameHeight": 143, "frames": 7 }
+    },
+    "deco_sparkle_diag1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8d1a0362-b366-49.png",
+      "description": "Map2: Animated diagonal sparkle 1 (반짝이 대각선 1), 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 784, "height": 492, "frameWidth": 196, "frameHeight": 164, "frames": 12 }
+    },
+    "deco_sparkle_diag2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/421049c4-fa66-4e.png",
+      "description": "Map2: Animated diagonal sparkle 2 (반짝이 대각선 2), 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 992, "height": 744, "frameWidth": 248, "frameHeight": 248, "frames": 12 }
+    },
+    "deco_sparkle_diag3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/8f9b4365-b687-4e.png",
+      "description": "Map2: Animated diagonal sparkle 3 (반짝이 대각선 3), 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 704, "height": 600, "frameWidth": 176, "frameHeight": 200, "frames": 12 }
+    },
+    "deco_sparkle_v1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/46213292-ae4d-43.png",
+      "description": "Map2: Animated vertical sparkle 1 (반짝이 세로 1), 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 480, "height": 648, "frameWidth": 120, "frameHeight": 216, "frames": 12 }
+    },
+    "deco_sparkle_v2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/de8c913d-d1b6-48.png",
+      "description": "Map2: Animated vertical sparkle 2 (반짝이 세로 2), 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 496, "height": 840, "frameWidth": 124, "frameHeight": 280, "frames": 12 }
+    },
+    "deco_sparkle_v3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/5c4781bc-0405-48.png",
+      "description": "Map2: Animated vertical sparkle 3 (반짝이 세로 3), 4x3 spritesheet, 12 frames",
+      "metadata": { "width": 480, "height": 636, "frameWidth": 120, "frameHeight": 212, "frames": 12 }
+    },
+    "deco_snowflake1": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/688bfed4-71e0-45.png",
+      "description": "Map1: Snowflake 1 decoration (눈송이1)",
+      "metadata": { "width": 200, "height": 164 }
+    },
+    "deco_snowflake2": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/baf67d2c-2dac-42.png",
+      "description": "Map1: Snowflake 2 decoration (눈송이2)",
+      "metadata": { "width": 280, "height": 280 }
+    },
+    "deco_snowflake3": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/eb611270-d120-40.png",
+      "description": "Map1: Snowflake 3 decoration (눈송이3)",
+      "metadata": { "width": 900, "height": 280 }
+    },
+    "deco_snowflake4": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a636f92a-3de1-4a.png",
+      "description": "Map1: Snowflake 4 decoration (눈송이4)",
+      "metadata": { "width": 148, "height": 132 }
+    },
+    "deco_white_baby_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/dcd790d2-9a44-4e.png",
+      "description": "Map3: Animated white baby yeti idle (흰주예기본), 2x2 spritesheet, 3 frames",
+      "metadata": { "width": 96, "height": 88, "frameWidth": 48, "frameHeight": 44, "frames": 3 }
+    },
+    "deco_brown_yeti_scratch": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/dd2075d4-2066-4d.png",
+      "description": "Map3: Animated brown yeti scratching (다주예긁적), 3x4 spritesheet, 11 frames",
+      "metadata": { "width": 304, "height": 216, "frameWidth": 76, "frameHeight": 72, "frames": 11 }
+    },
+    "deco_couple_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/4dec7043-cb5d-4b.png",
+      "description": "Map3: Animated couple yeti (커플예티), 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 504, "height": 420, "frameWidth": 168, "frameHeight": 140, "frames": 8 }
+    },
+    "deco_dark_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/427cf364-8ad0-45.png",
+      "description": "Map3: Animated dark yeti attacking (그림예티), 2x2 spritesheet, 4 frames",
+      "metadata": { "width": 376, "height": 320, "frameWidth": 188, "frameHeight": 160, "frames": 4 }
+    },
+    "deco_ski_yeti": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/7bdd9cc5-cc0c-40.png",
+      "description": "Map3: Animated ski yeti (스키예티), 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 636, "height": 660, "frameWidth": 212, "frameHeight": 220, "frames": 8 }
+    },
+    "deco_ghost_pepe": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/9170650b-cdeb-4d.png",
+      "description": "Map3: Animated ghost pepe with crown (유령페페), 3x4 spritesheet, 12 frames",
+      "metadata": { "width": 288, "height": 168, "frameWidth": 72, "frameHeight": 56, "frames": 12 }
+    },
+    "deco_mini_white": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cb393ab4-3b17-4d.png",
+      "description": "Map3: Animated mini white spiky creature (리티), 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 96, "height": 96, "frameWidth": 32, "frameHeight": 32, "frames": 8 }
+    },
+    "deco_grandpa_baby_fur": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/50c062b7-3912-41.png",
+      "description": "Map3: Animated grandpa baby fur yeti (할비애기털), 2x3 spritesheet, 6 frames",
+      "metadata": { "width": 204, "height": 128, "frameWidth": 68, "frameHeight": 64, "frames": 6 }
+    },
+    "effect_closet_sparkle": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cf9a084d-cd8c-40.png",
+      "description": "Closet preview continuous sparkle effect, 4x5 spritesheet, 18 frames",
+      "metadata": { "width": 540, "height": 400, "frameWidth": 108, "frameHeight": 100, "frames": 18 }
+    },
+    "effect_outfit_change": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/02df391c-9054-4b.png",
+      "description": "Outfit change one-time effect, 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 528, "height": 456, "frameWidth": 176, "frameHeight": 152, "frames": 8 }
+    },
+    "effect_look_here_bg": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/cba6f1f8-92f3-42.png",
+      "description": "Look here UI background effect, 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 600, "height": 552, "frameWidth": 200, "frameHeight": 184, "frames": 8 }
+    },
+    "effect_countdown_bg": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/bde42593-c1d8-4e.png",
+      "description": "Countdown 3,2,1 UI background effect, 3x3 spritesheet, 8 frames",
+      "metadata": { "width": 372, "height": 372, "frameWidth": 124, "frameHeight": 124, "frames": 8 }
+    },
+    "txt_max_chars_kr": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/072c08fa-1215-49.png",
+      "description": "Max 6 chars Korean version (한글, 영어, 숫자만)",
+      "metadata": { "width": 358, "height": 25 }
+    },
+    "pad_left": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/dc7a1006-0f76-49.png",
+      "description": "Mobile left arrow button (icy winter theme)",
+      "metadata": { "width": 215, "height": 215 }
+    },
+    "pad_right": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/5d0ea9ea-050a-48.png",
+      "description": "Mobile right arrow button (icy winter theme)",
+      "metadata": { "width": 215, "height": 215 }
+    },
+    "pad_jump": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/637859bd-a416-42.png",
+      "description": "Mobile jump button (icy winter theme)",
+      "metadata": { "width": 258, "height": 258 }
+    },
+    "pad_skill_q": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/c4ee7363-8a0b-41.png",
+      "description": "Mobile skill Q dash button active",
+      "metadata": { "width": 189, "height": 189 }
+    },
+    "pad_skill_q_dis": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f73aa24d-87e3-43.png",
+      "description": "Mobile skill Q dash button inactive (cooldown)",
+      "metadata": { "width": 189, "height": 189 }
+    },
+    "pad_skill_w": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/f9f9b652-a96b-48.png",
+      "description": "Mobile skill W smash button active",
+      "metadata": { "width": 189, "height": 189 }
+    },
+    "pad_skill_w_dis": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/4cab79a1-7d8b-49.png",
+      "description": "Mobile skill W smash button inactive (cooldown)",
+      "metadata": { "width": 189, "height": 189 }
+    },
+    "pad_skill_e": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/c52fd7c5-d449-47.png",
+      "description": "Mobile skill E pepe button active",
+      "metadata": { "width": 189, "height": 189 }
+    },
+    "pad_skill_e_dis": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/a7a46131-4179-41.png",
+      "description": "Mobile skill E pepe button inactive (cooldown)",
+      "metadata": { "width": 189, "height": 189 }
+    },
+    "deco_kingflower": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/e7603192-a8e5-4f.png",
+      "description": "King Flower animated sprite, 10 frames",
+      "metadata": { "width": 856, "height": 684, "frameWidth": 214, "frameHeight": 228, "frames": 10 }
+    },
+    "deco_cooking": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/0cf8293b-3741-48.png",
+      "description": "Cooking animated sprite, 12 frames",
+      "metadata": { "width": 912, "height": 432, "frameWidth": 228, "frameHeight": 144, "frames": 12 }
+    },
+    "deco_yeti_cake": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/6b5a5d3a-cd3f-4c.png",
+      "description": "Mini Yeti Cake, 14 frames",
+      "metadata": { "width": 880, "height": 944, "frameWidth": 220, "frameHeight": 236, "frames": 14 }
+    },
+    "deco_yeti_explosion": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/97952b4d-7851-4c.png",
+      "description": "Yeti Explosion, 16 frames",
+      "metadata": { "width": 1648, "height": 1264, "frameWidth": 412, "frameHeight": 316, "frames": 16 }
+    },
+    "deco_yeti_barbell": {
+      "url": "https://agent8-games.verse8.io/0x50fc45c3acff950c98ec3accbeb60c60923d7aa3/chat-uploads/eaee812a-cdb1-4b.png",
+      "description": "Barbell Yeti, 4 frames",
+      "metadata": { "width": 424, "height": 328, "frameWidth": 212, "frameHeight": 164, "frames": 4 }
+    }
+  }
+}

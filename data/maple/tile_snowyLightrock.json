@@ -1,0 +1,320 @@
+{
+	"bsc" : 
+	{
+		"0" : 
+		{
+			"_hash" : "89202fe207471347240372e94b7e3933b1e81ac5a14dc90caa5c64ad4c7da33e",
+			"_path" : "Map/Tile/snowyLightrock/bsc/0.png",
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : 0
+		},
+		"1" : 
+		{
+			"_hash" : "c13c26d26277721622f50a4927ee878a14b7b00413f597d3b6fba2e9e5ebb171",
+			"_path" : "Map/Tile/snowyLightrock/bsc/1.png",
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : 0
+		},
+		"2" : 
+		{
+			"_hash" : "a18ff1245b069e828cc7e86db98ec55656219816b8915475efb6a022943665a9",
+			"_path" : "Map/Tile/snowyLightrock/bsc/2.png",
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : 0
+		},
+		"3" : 
+		{
+			"_hash" : "bda1954c2fef2009029eaa17294bace153e8ff33af03afd5f2285c971a38f93e",
+			"_path" : "Map/Tile/snowyLightrock/bsc/3.png",
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : 0
+		},
+		"4" : 
+		{
+			"_hash" : "11d8f30963095c9ab9dc8b0759ad308e68d44602436380882938d8ef873ad9df",
+			"_path" : "Map/Tile/snowyLightrock/bsc/4.png",
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : 0
+		}
+	},
+	"edD" : 
+	{
+		"0" : 
+		{
+			"_hash" : "0ebb7f821d6d6d236ab7e75c1a3cb7c4d9bff6977f2487543d429a7ccca1ff6f",
+			"_path" : "Map/Tile/snowyLightrock/edD/0.png",
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 33,
+				"y" : 0
+			},
+			"z" : -4
+		}
+	},
+	"edU" : 
+	{
+		"0" : 
+		{
+			"_hash" : "9de076b67e4dfc7b9a71973db62dfee20aa422c2dd1f88d83c83c50782f6e115",
+			"_path" : "Map/Tile/snowyLightrock/edU/0.png",
+			"foothold" : 
+			{
+				"x" : -40,
+				"y" : -26
+			},
+			"origin" : 
+			{
+				"x" : 50,
+				"y" : 34
+			},
+			"z" : -4
+		}
+	},
+	"enH0" : 
+	{
+		"0" : 
+		{
+			"_hash" : "eab5115026a0338cadad735c65e7667042a0b46f6f43426ccba9e36389e98b96",
+			"_path" : "Map/Tile/snowyLightrock/enH0/0.png",
+			"foothold" : 
+			{
+				"x" : 0,
+				"y" : -26
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 33
+			},
+			"z" : -3
+		},
+		"1" : 
+		{
+			"_hash" : "f480a5dacbf56a5162ae07d54a57a19a99dfa1f86d14d1c1a21cb71eee3985fb",
+			"_path" : "Map/Tile/snowyLightrock/enH0/1.png",
+			"foothold" : 
+			{
+				"x" : 0,
+				"y" : -26
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 33
+			},
+			"z" : -3
+		},
+		"2" : 
+		{
+			"_hash" : "58fd0a49d7fc7573fc857295491059f0ecf33ee2db94bd48729bcba30e8b91c1",
+			"_path" : "Map/Tile/snowyLightrock/enH0/2.png",
+			"foothold" : 
+			{
+				"x" : 0,
+				"y" : -26
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 33
+			},
+			"z" : -3
+		}
+	},
+	"enH1" : 
+	{
+		"0" : 
+		{
+			"_hash" : "417eef52a11f452d535ae3b62886175cbd8757d66f3d8ff711acff893f4afb91",
+			"_path" : "Map/Tile/snowyLightrock/enH1/0.png",
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : -3
+		},
+		"1" : 
+		{
+			"_hash" : "66e8a2eb4d8c41d72d7bf066a7c5bb26dc250ef3fd4eeab846daf61fb8d751d5",
+			"_path" : "Map/Tile/snowyLightrock/enH1/1.png",
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : -3
+		}
+	},
+	"enV0" : 
+	{
+		"0" : 
+		{
+			"_hash" : "24907bf879fabf6b225d63e509f7ba0dd0ec47cc86d4861c1b73d5f3480c0be9",
+			"_path" : "Map/Tile/snowyLightrock/enV0/0.png",
+			"foothold" : 
+			{
+				"x" : -40,
+				"y" : 0
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 33,
+				"y" : 0
+			},
+			"z" : -2
+		},
+		"1" : 
+		{
+			"_hash" : "4c148bfd7af1a526a152599cb45f7c07e46b2811411c9cd756bfc4900e8fd794",
+			"_path" : "Map/Tile/snowyLightrock/enV0/1.png",
+			"foothold" : 
+			{
+				"x" : -40,
+				"y" : 0
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 34,
+				"y" : 0
+			},
+			"z" : -2
+		}
+	},
+	"enV1" : 
+	{
+		"0" : 
+		{
+			"_hash" : "58f93ec1dbf4a373da1f52b523e8627cfd8db3ec48d1b5193bf26b4587d87f89",
+			"_path" : "Map/Tile/snowyLightrock/enV1/0.png",
+			"foothold" : 
+			{
+				"x" : 40,
+				"y" : 0
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : -2
+		},
+		"1" : 
+		{
+			"_hash" : "38d2590f2cd440cb39a8282c0f892ec672523e02cc7d9c162eeabea00c71adc1",
+			"_path" : "Map/Tile/snowyLightrock/enV1/1.png",
+			"foothold" : 
+			{
+				"x" : 40,
+				"y" : 0
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : -2
+		}
+	},
+	"info" : null,
+	"slLD" : 
+	{
+		"0" : 
+		{
+			"_hash" : "7ec38638f58f70cdbf5914abf2ad0d7ab6cbb524b854b8b8c7f7619f4088e3e5",
+			"_path" : "Map/Tile/snowyLightrock/slLD/0.png",
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 90,
+				"y" : 0
+			},
+			"z" : -3
+		}
+	},
+	"slLU" : 
+	{
+		"0" : 
+		{
+			"_hash" : "581386c17781d417714bb2a36e9281ed751bc4184b5ae6af28bd140e0de363be",
+			"_path" : "Map/Tile/snowyLightrock/slLU/0.png",
+			"foothold" : 
+			{
+				"x" : -90,
+				"y" : -86
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 90,
+				"y" : 89
+			},
+			"z" : -3
+		}
+	},
+	"slRD" : 
+	{
+		"0" : 
+		{
+			"_hash" : "3be888553801687aad5d4a500d08b384067f9215b1374e85cc7859570c366093",
+			"_path" : "Map/Tile/snowyLightrock/slRD/0.png",
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 0
+			},
+			"z" : -3
+		}
+	},
+	"slRU" : 
+	{
+		"0" : 
+		{
+			"_hash" : "5b9829d3fc80fee58995a7fb18e382d3c33cc99867a0263c9314d061cbd05721",
+			"_path" : "Map/Tile/snowyLightrock/slRU/0.png",
+			"foothold" : 
+			{
+				"x" : 0,
+				"y" : -86
+			},
+			"map" : null,
+			"origin" : 
+			{
+				"x" : 0,
+				"y" : 90
+			},
+			"z" : -3
+		}
+	}
+}

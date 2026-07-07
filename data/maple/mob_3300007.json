@@ -1,0 +1,455 @@
+{
+  "id": "3300007",
+  "type": "mob",
+  "cdnBase": "https://resource-static.msu.io/data",
+  "availableStates": [
+    "attack1",
+    "die1",
+    "hit1",
+    "move",
+    "skill1",
+    "stand"
+  ],
+  "render_plan": [
+    {
+      "state": "stand",
+      "frame": "0",
+      "part": "mob",
+      "path": "Mob/3300007/stand/0.png",
+      "origin": {
+        "x": 53,
+        "y": 164
+      },
+      "texture_key": "maple_mob_stand_0_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "1",
+      "part": "mob",
+      "path": "Mob/3300007/stand/1.png",
+      "origin": {
+        "x": 53,
+        "y": 163
+      },
+      "texture_key": "maple_mob_stand_1_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "2",
+      "part": "mob",
+      "path": "Mob/3300007/stand/2.png",
+      "origin": {
+        "x": 53,
+        "y": 162
+      },
+      "texture_key": "maple_mob_stand_2_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "3",
+      "part": "mob",
+      "path": "Mob/3300007/stand/3.png",
+      "origin": {
+        "x": 53,
+        "y": 161
+      },
+      "texture_key": "maple_mob_stand_3_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "4",
+      "part": "mob",
+      "path": "Mob/3300007/stand/2.png",
+      "origin": {
+        "x": 53,
+        "y": 162
+      },
+      "texture_key": "maple_mob_stand_4_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "5",
+      "part": "mob",
+      "path": "Mob/3300007/stand/5.png",
+      "origin": {
+        "x": 53,
+        "y": 163
+      },
+      "texture_key": "maple_mob_stand_5_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "6",
+      "part": "mob",
+      "path": "Mob/3300007/stand/6.png",
+      "origin": {
+        "x": 53,
+        "y": 164
+      },
+      "texture_key": "maple_mob_stand_6_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "7",
+      "part": "mob",
+      "path": "Mob/3300007/stand/7.png",
+      "origin": {
+        "x": 53,
+        "y": 163
+      },
+      "texture_key": "maple_mob_stand_7_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "8",
+      "part": "mob",
+      "path": "Mob/3300007/stand/8.png",
+      "origin": {
+        "x": 53,
+        "y": 162
+      },
+      "texture_key": "maple_mob_stand_8_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "9",
+      "part": "mob",
+      "path": "Mob/3300007/stand/9.png",
+      "origin": {
+        "x": 53,
+        "y": 161
+      },
+      "texture_key": "maple_mob_stand_9_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "10",
+      "part": "mob",
+      "path": "Mob/3300007/stand/10.png",
+      "origin": {
+        "x": 53,
+        "y": 162
+      },
+      "texture_key": "maple_mob_stand_10_mob",
+      "delay": 120
+    },
+    {
+      "state": "stand",
+      "frame": "11",
+      "part": "mob",
+      "path": "Mob/3300007/stand/11.png",
+      "origin": {
+        "x": 53,
+        "y": 163
+      },
+      "texture_key": "maple_mob_stand_11_mob",
+      "delay": 120
+    },
+    {
+      "state": "move",
+      "frame": "0",
+      "part": "mob",
+      "path": "Mob/3300007/move/0.png",
+      "origin": {
+        "x": 53,
+        "y": 163
+      },
+      "texture_key": "maple_mob_move_0_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "1",
+      "part": "mob",
+      "path": "Mob/3300007/move/1.png",
+      "origin": {
+        "x": 53,
+        "y": 169
+      },
+      "texture_key": "maple_mob_move_1_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "2",
+      "part": "mob",
+      "path": "Mob/3300007/move/2.png",
+      "origin": {
+        "x": 53,
+        "y": 170
+      },
+      "texture_key": "maple_mob_move_2_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "3",
+      "part": "mob",
+      "path": "Mob/3300007/move/3.png",
+      "origin": {
+        "x": 53,
+        "y": 171
+      },
+      "texture_key": "maple_mob_move_3_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "4",
+      "part": "mob",
+      "path": "Mob/3300007/move/4.png",
+      "origin": {
+        "x": 53,
+        "y": 163
+      },
+      "texture_key": "maple_mob_move_4_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "5",
+      "part": "mob",
+      "path": "Mob/3300007/move/1.png",
+      "origin": {
+        "x": 53,
+        "y": 169
+      },
+      "texture_key": "maple_mob_move_5_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "6",
+      "part": "mob",
+      "path": "Mob/3300007/move/6.png",
+      "origin": {
+        "x": 53,
+        "y": 170
+      },
+      "texture_key": "maple_mob_move_6_mob",
+      "delay": 180
+    },
+    {
+      "state": "move",
+      "frame": "7",
+      "part": "mob",
+      "path": "Mob/3300007/move/7.png",
+      "origin": {
+        "x": 53,
+        "y": 171
+      },
+      "texture_key": "maple_mob_move_7_mob",
+      "delay": 180
+    }
+  ],
+  "zmap": [
+    "Bd",
+    "Hd",
+    "Hr",
+    "Fc",
+    "At",
+    "Af",
+    "Am",
+    "Ae",
+    "As",
+    "Ay",
+    "Cp",
+    "Ri",
+    "Gv",
+    "Wp",
+    "Si",
+    "So",
+    "Pn",
+    "Ws",
+    "Ma",
+    "Wg",
+    "Sr",
+    "Tm",
+    "Sd",
+    "backTamingMobMid",
+    "backMobEquipUnderSaddle",
+    "backSaddle",
+    "backMobEquipMid",
+    "backTamingMobFront",
+    "backMobEquipFront",
+    "mobEquipRear",
+    "tamingMobRear",
+    "saddleRear",
+    "characterEnd",
+    "backWeapon",
+    "backHairBelowHead",
+    "backShieldBelowBody",
+    "backMailChestAccessory",
+    "backCapAccessory",
+    "backAccessoryFace",
+    "backAccessoryEar",
+    "backBody",
+    "backGlove",
+    "backGloveWrist",
+    "backWeaponOverGlove",
+    "backMailChestBelowPants",
+    "backPantsBelowShoes",
+    "backShoesBelowPants",
+    "backPants",
+    "backShoes",
+    "backPantsOverShoesBelowMailChest",
+    "backMailChest",
+    "backPantsOverMailChest",
+    "backMailChestOverPants",
+    "backHead",
+    "backAccessoryFaceOverHead",
+    "backAccessoryOverHead",
+    "backCape",
+    "backHairBelowCap",
+    "backHairBelowCapNarrow",
+    "backHairBelowCapWide",
+    "backWeaponOverHead",
+    "backCap",
+    "backHair",
+    "backCapOverHair",
+    "backShield",
+    "backWeaponOverShield",
+    "backWing",
+    "backHairOverCape",
+    "weaponBelowBody",
+    "hairBelowBody",
+    "capeBelowBody",
+    "shieldBelowBody",
+    "capAccessoryBelowBody",
+    "gloveBelowBody",
+    "gloveWristBelowBody",
+    "body",
+    "gloveOverBody",
+    "mailChestBelowPants",
+    "pantsBelowShoes",
+    "shoes",
+    "pants",
+    "mailChestOverPants",
+    "shoesOverPants",
+    "pantsOverShoesBelowMailChest",
+    "shoesTop",
+    "mailChest",
+    "pantsOverMailChest",
+    "mailChestOverHighest",
+    "gloveWristOverBody",
+    "mailChestTop",
+    "weaponOverBody",
+    "armBelowHead",
+    "mailArmBelowHead",
+    "armBelowHeadOverMailChest",
+    "gloveBelowHead",
+    "mailArmBelowHeadOverMailChest",
+    "gloveWristBelowHead",
+    "weaponOverArmBelowHead",
+    "shield",
+    "weapon",
+    "arm",
+    "hand",
+    "glove",
+    "mailArm",
+    "gloveWrist",
+    "cape",
+    "head",
+    "hairShade",
+    "accessoryFaceBelowFace",
+    "accessoryEyeBelowFace",
+    "face",
+    "accessoryFaceOverFaceBelowCap",
+    "capBelowAccessory",
+    "accessoryEar",
+    "capAccessoryBelowAccFace",
+    "accessoryFace",
+    "accessoryEyeShadow",
+    "accessoryEye",
+    "hair",
+    "cap",
+    "capAccessory",
+    "accessoryEyeOverCap",
+    "hairOverHead",
+    "accessoryOverHair",
+    "accessoryEarOverHair",
+    "capOverHair",
+    "weaponBelowArm",
+    "armOverHairBelowWeapon",
+    "mailArmOverHairBelowWeapon",
+    "armOverHair",
+    "gloveBelowMailArm",
+    "mailArmOverHair",
+    "gloveWristBelowMailArm",
+    "weaponOverArm",
+    "handBelowWeapon",
+    "gloveBelowWeapon",
+    "gloveWristBelowWeapon",
+    "shieldOverHair",
+    "weaponOverHand",
+    "handOverHair",
+    "gloveOverHair",
+    "gloveWristOverHair",
+    "weaponOverGlove",
+    "capeOverHead",
+    "weaponWristOverGlove",
+    "emotionOverBody",
+    "characterStart",
+    "tamingMobMid",
+    "mobEquipUnderSaddle",
+    "saddleFront",
+    "mobEquipMid",
+    "tamingMobFront",
+    "mobEquipFront"
+  ],
+  "info": {
+    "HPgaugeHide": 1,
+    "MADamage": 247,
+    "MDDamage": 70,
+    "MDRate": 25,
+    "PADamage": 247,
+    "PDDamage": 50,
+    "PDRate": 25,
+    "acc": 63,
+    "attack": {
+      "0": {
+        "action": 1,
+        "attackRatio": 100,
+        "conMP": 2,
+        "type": 0
+      }
+    },
+    "bodyAttack": 1,
+    "boss": 1,
+    "category": 1,
+    "eva": 6,
+    "exp": 0,
+    "explosiveReward": 1,
+    "firstAttack": 1,
+    "fs": "10",
+    "hpRecovery": 150,
+    "hpTagBgcolor": 5,
+    "hpTagColor": 3,
+    "level": 35,
+    "maxHP": 70000,
+    "maxMP": 1000,
+    "mobType": "7H",
+    "mpRecovery": 1000,
+    "pushed": 200,
+    "skill": {
+      "0": {
+        "action": 1,
+        "effectAfter": 0,
+        "level": 165,
+        "skill": 200
+      }
+    },
+    "speed": -30,
+    "summonType": 1
+  }
+}
