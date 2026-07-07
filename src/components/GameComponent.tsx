@@ -132,6 +132,8 @@ const GameComponent: React.FC = () => {
 
   const roomAllUserStates = useRoomAllUserStates();
   const states = (roomAllUserStates || []) as PlayerState[];
+  const statesRef = useRef(states);
+  useEffect(() => { statesRef.current = states; }, [states]);
 
   const isUnlocked = (item: ShopItem) => totalWins >= item.unlockWins && totalPoints >= item.unlockPoints;
 
@@ -388,7 +390,7 @@ const GameComponent: React.FC = () => {
     setTransitioning(true);
     setScreen("playing");
     setGameResultShown(false);
-    const onlineCount = states.filter((s: any) => s.online && s.account && s.account.length >= 20).length;
+    const onlineCount = statesRef.current.filter((s: any) => s.online && s.account && s.account.length >= 20).length;
     const scene = gameInstanceRef.current?.scene.getScene("MainScene") as MainScene;
     if (scene && scene.scene.isActive()) {
       scene.setMyAccount(server.account || "");
@@ -418,7 +420,7 @@ const GameComponent: React.FC = () => {
     let lastCount = 0;
     if (matchingTimerRef.current) clearInterval(matchingTimerRef.current);
     matchingTimerRef.current = setInterval(() => {
-      const realOnline = states.filter((s: any) => s.online && s.account && s.account.length >= 20).length;
+      const realOnline = statesRef.current.filter((s: any) => s.online && s.account && s.account.length >= 20).length;
       const elapsed = Date.now() - startTs;
       if (realOnline >= 2 || elapsed >= 10000) {
         clearInterval(matchingTimerRef.current!);
